@@ -34,7 +34,7 @@ DELETE FROM studentfeedback where studentid=5;
 set sql_safe_updates=0; -- without primary key and unique key
 update studentfeedback set phoneno=7904102041 where studentid=2;
 update studentfeedback set clg="CKCET" where phoneno=7904102041;
--- update
+-- update all
 
 -- alter (ddl command)
 alter table studentfeedback add primary key(studentid);
